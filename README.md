@@ -1,1 +1,2 @@
-Working through zero 2 prod rust book: https://www.zero2prod.com/index.html?country_code=US
+- Working through zero 2 prod rust book: https://www.zero2prod.com/index.html?country_code=US
+- Codecov reporting here: https://app.codecov.io/github/sudopluto/zero2prod-sandbox
