@@ -39,11 +39,6 @@ jobs:
         with:
           name: "Coverage Report"
           path: coverage/
-      - name: Upload to Codecov
-        uses: codecov/codecov-action@v7
-        with:
-          files: lcov.info
-          fail_ci_if_error: true
   clippy:
     name: Cargo clippy
     runs-on: ubuntu-latest
